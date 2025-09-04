@@ -1,0 +1,62 @@
+:root {
+  --linux-bg-dark: #222436;
+  --linux-bg-light: #2e3440;
+  --linux-accent-blue: #5e81ac;
+  --linux-accent-green: #8fbcbb;
+  --linux-text: #d8dee9;
+  --linux-border: #4c566a;
+  --linux-window-btn-red: #bf616a;
+  --linux-window-btn-yellow: #ebcb8b;
+  --linux-window-btn-green: #a3be8c;
+  --linux-font: 'Fira Mono', 'Ubuntu Mono', monospace;
+}
+
+body {
+  background: var(--linux-bg-dark);
+  color: var(--linux-text);
+  font-family: var(--linux-font);
+}
+
+.header, .navbar, .footer {
+  background: var(--linux-bg-light);
+  border-bottom: 1px solid var(--linux-border);
+}
+
+.button, .btn {
+  background: var(--linux-accent-blue);
+  color: var(--linux-text);
+  border-radius: 4px;
+  border: none;
+  padding: 0.5em 1em;
+  font-family: var(--linux-font);
+  margin: 0.25em;
+  transition: background 0.2s;
+}
+
+.button:hover, .btn:hover {
+  background: var(--linux-accent-green);
+}
+
+.card, .modal {
+  background: var(--linux-bg-light);
+  border: 1px solid var(--linux-border);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px #0003;
+  padding: 1em;
+}
+
+.linux-window-controls {
+  display: flex;
+  gap: 0.5em;
+  margin-bottom: 0.5em;
+}
+
+.linux-window-btn {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.linux-window-btn.red { background: var(--linux-window-btn-red); }
+.linux-window-btn.yellow { background: var(--linux-window-btn-yellow); }
+.linux-window-btn.green { background: var(--linux-window-btn-green); }
